@@ -1,0 +1,42 @@
+[
+  {
+    "rank": 1,
+    "company": "Atlassian",
+    "industry": "SaaS",
+    "priority": "Tier 1",
+    "fit_score": 10,
+    "why_fit": "Massive engineering organisation and AI-native culture"
+  },
+  {
+    "rank": 2,
+    "company": "Canva",
+    "industry": "SaaS",
+    "priority": "Tier 1",
+    "fit_score": 10,
+    "why_fit": "Hyper-growth engineering environment"
+  },
+  {
+    "rank": 3,
+    "company": "Commonwealth Bank",
+    "industry": "Banking",
+    "priority": "Tier 1",
+    "fit_score": 9,
+    "why_fit": "Large engineering workforce and modernization pressure"
+  },
+  {
+    "rank": 4,
+    "company": "Macquarie Group",
+    "industry": "Financial Services",
+    "priority": "Tier 1",
+    "fit_score": 9,
+    "why_fit": "Engineering-heavy trading and infrastructure teams"
+  },
+  {
+    "rank": 5,
+    "company": "Telstra",
+    "industry": "Telecommunications",
+    "priority": "Tier 1",
+    "fit_score": 8,
+    "why_fit": "Large-scale software transformation programs"
+  }
+]
